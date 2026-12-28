@@ -1,0 +1,2 @@
+# M1 wireframe screen inventory
+Save screenshots or exports of the main low-fidelity screens here: login, register, student-dashboard, assignment-list, assignment-detail, task-management, teacher-dashboard, assignment-management, review-submission, grading-feedback. The image generated in the conversation is a visual reference, not a real Figma file or link. Add actual wireframe exports for submission.
